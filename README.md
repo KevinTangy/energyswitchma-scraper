@@ -2,7 +2,7 @@
 
 Daily electricity supply rates from [EnergySwitch MA](https://energyswitchma.gov), comparing each city's utility basic service rate (National Grid or Eversource) with the cheapest supplier offer.
 
-**Last updated:** December 15, 2026
+**Last updated:** December 16, 2026
 
 ## Today's savings
 
@@ -13,25 +13,25 @@ Daily electricity supply rates from [EnergySwitch MA](https://energyswitchma.gov
 
 | City | Utility | Basic service | Cheapest offer | Cheapest supplier | Savings | Cheapest non-town-program offer | Supplier | Savings |
 |---|---|---:|---:|---|---:|---:|---|---:|
-| Winthrop | National Grid | 17.185¢ | 12.910¢ | Town of Winthrop Community Electricity | 4.275¢ | 14.100¢ | CleanChoice Energy | 3.085¢ |
-| Winchester | Eversource | 17.323¢ | 13.120¢ | Town of Winchester: WinPower | 4.203¢ | 14.100¢ | CleanChoice Energy | 3.223¢ |
-| Waltham | Eversource | 17.323¢ | 13.200¢ | Town of Waltham Community Electricity | 4.123¢ | 14.100¢ | CleanChoice Energy | 3.223¢ |
-| Somerville | Eversource | 17.323¢ | 13.220¢ | City of Somerville Community Choice Electricity | 4.103¢ | 14.100¢ | CleanChoice Energy | 3.223¢ |
-| Stoneham | Eversource | 17.323¢ | 13.360¢ | Town of Stoneham Community Electricity Aggregation | 3.963¢ | 14.100¢ | CleanChoice Energy | 3.223¢ |
-| Arlington | Eversource | 17.323¢ | 13.380¢ | Town of Arlington Community Electricity | 3.943¢ | 14.100¢ | CleanChoice Energy | 3.223¢ |
-| Brookline | Eversource | 17.323¢ | 13.400¢ | Town of Brookline Green Electricity | 3.923¢ | 14.100¢ | CleanChoice Energy | 3.223¢ |
-| Malden | National Grid | 17.185¢ | 13.345¢ | Malden Community Electricity | 3.840¢ | 14.100¢ | CleanChoice Energy | 3.085¢ |
-| Woburn | Eversource | 17.323¢ | 13.495¢ | City of Woburn Community Electricity | 3.828¢ | 14.100¢ | CleanChoice Energy | 3.223¢ |
-| Quincy | National Grid | 17.185¢ | 13.394¢ | City of Quincy Community Electricity | 3.791¢ | 14.100¢ | CleanChoice Energy | 3.085¢ |
-| Boston | Eversource | 17.323¢ | 13.644¢ | City of Boston Community Choice Electricity Program | 3.679¢ | 14.100¢ | CleanChoice Energy | 3.223¢ |
-| Cambridge | Eversource | 17.323¢ | 13.770¢ | Cambridge Community Electricity | 3.553¢ | 14.100¢ | CleanChoice Energy | 3.223¢ |
-| Medford | National Grid | 17.185¢ | 13.720¢ | City of Medford Community Electricity Aggregation | 3.465¢ | 14.100¢ | CleanChoice Energy | 3.085¢ |
-| Burlington | Eversource | 17.323¢ | 14.100¢ | CleanChoice Energy | 3.223¢ | 14.100¢ | CleanChoice Energy | 3.223¢ |
-| Chelsea | Eversource | 17.323¢ | 14.100¢ | CleanChoice Energy | 3.223¢ | 14.100¢ | CleanChoice Energy | 3.223¢ |
-| Everett | National Grid | 17.185¢ | 14.100¢ | CleanChoice Energy | 3.085¢ | 14.100¢ | CleanChoice Energy | 3.085¢ |
-| Melrose | National Grid | 17.185¢ | 14.100¢ | CleanChoice Energy | 3.085¢ | 14.100¢ | CleanChoice Energy | 3.085¢ |
-| Revere | National Grid | 17.185¢ | 14.100¢ | CleanChoice Energy | 3.085¢ | 14.100¢ | CleanChoice Energy | 3.085¢ |
-| Saugus | National Grid | 17.185¢ | 14.100¢ | CleanChoice Energy | 3.085¢ | 14.100¢ | CleanChoice Energy | 3.085¢ |
+| Winthrop | National Grid | 17.185¢ | 12.910¢ | Town of Winthrop Community Electricity | 4.275¢ | 14.090¢ | Inspire Clean Energy | 3.095¢ |
+| Winchester | Eversource | 17.323¢ | 13.120¢ | Town of Winchester: WinPower | 4.203¢ | 14.090¢ | Inspire Clean Energy | 3.233¢ |
+| Waltham | Eversource | 17.323¢ | 13.200¢ | Town of Waltham Community Electricity | 4.123¢ | 14.090¢ | Inspire Clean Energy | 3.233¢ |
+| Somerville | Eversource | 17.323¢ | 13.220¢ | City of Somerville Community Choice Electricity | 4.103¢ | 14.090¢ | Inspire Clean Energy | 3.233¢ |
+| Stoneham | Eversource | 17.323¢ | 13.360¢ | Town of Stoneham Community Electricity Aggregation | 3.963¢ | 14.090¢ | Inspire Clean Energy | 3.233¢ |
+| Arlington | Eversource | 17.323¢ | 13.380¢ | Town of Arlington Community Electricity | 3.943¢ | 14.090¢ | Inspire Clean Energy | 3.233¢ |
+| Brookline | Eversource | 17.323¢ | 13.400¢ | Town of Brookline Green Electricity | 3.923¢ | 14.090¢ | Inspire Clean Energy | 3.233¢ |
+| Malden | National Grid | 17.185¢ | 13.345¢ | Malden Community Electricity | 3.840¢ | 14.090¢ | Inspire Clean Energy | 3.095¢ |
+| Woburn | Eversource | 17.323¢ | 13.495¢ | City of Woburn Community Electricity | 3.828¢ | 14.090¢ | Inspire Clean Energy | 3.233¢ |
+| Quincy | National Grid | 17.185¢ | 13.394¢ | City of Quincy Community Electricity | 3.791¢ | 14.090¢ | Inspire Clean Energy | 3.095¢ |
+| Boston | Eversource | 17.323¢ | 13.644¢ | City of Boston Community Choice Electricity Program | 3.679¢ | 14.090¢ | Inspire Clean Energy | 3.233¢ |
+| Cambridge | Eversource | 17.323¢ | 13.770¢ | Cambridge Community Electricity | 3.553¢ | 14.090¢ | Inspire Clean Energy | 3.233¢ |
+| Medford | National Grid | 17.185¢ | 13.720¢ | City of Medford Community Electricity Aggregation | 3.465¢ | 14.090¢ | Inspire Clean Energy | 3.095¢ |
+| Burlington | Eversource | 17.323¢ | 14.090¢ | Inspire Clean Energy | 3.233¢ | 14.090¢ | Inspire Clean Energy | 3.233¢ |
+| Chelsea | Eversource | 17.323¢ | 14.090¢ | Inspire Clean Energy | 3.233¢ | 14.090¢ | Inspire Clean Energy | 3.233¢ |
+| Everett | National Grid | 17.185¢ | 14.090¢ | Inspire Clean Energy | 3.095¢ | 14.090¢ | Inspire Clean Energy | 3.095¢ |
+| Melrose | National Grid | 17.185¢ | 14.090¢ | Inspire Clean Energy | 3.095¢ | 14.090¢ | Inspire Clean Energy | 3.095¢ |
+| Revere | National Grid | 17.185¢ | 14.090¢ | Inspire Clean Energy | 3.095¢ | 14.090¢ | Inspire Clean Energy | 3.095¢ |
+| Saugus | National Grid | 17.185¢ | 14.090¢ | Inspire Clean Energy | 3.095¢ | 14.090¢ | Inspire Clean Energy | 3.095¢ |
 
 Rates are in cents per kWh. Savings is basic service minus the offer; a negative number would mean basic service is cheaper. The non-town-program columns leave out the town's own electricity program (municipal aggregation), showing the best deal from a regular supplier.
 
