@@ -2,7 +2,7 @@
 
 Daily electricity supply rates from [EnergySwitch MA](https://energyswitchma.gov), comparing each city's utility basic service rate (National Grid or Eversource) with the cheapest supplier offer.
 
-**Last updated:** December 30, 2026
+**Last updated:** December 31, 2026
 
 ## Today's savings
 
@@ -14,17 +14,17 @@ Daily electricity supply rates from [EnergySwitch MA](https://energyswitchma.gov
 | City | Utility | Basic service | Cheapest offer | Cheapest supplier | Savings | Cheapest non-town-program offer | Supplier | Savings |
 |---|---|---:|---:|---|---:|---:|---|---:|
 | Winthrop | National Grid | 17.185¢ | 12.910¢ | Town of Winthrop Community Electricity | 4.275¢ | 13.290¢ | Inspire Clean Energy | 3.895¢ |
-| Winchester | Eversource | 17.323¢ | 13.120¢ | Town of Winchester: WinPower | 4.203¢ | 13.300¢ | CleanChoice Energy | 4.023¢ |
-| Waltham | Eversource | 17.323¢ | 13.200¢ | Town of Waltham Community Electricity | 4.123¢ | 13.300¢ | CleanChoice Energy | 4.023¢ |
-| Somerville | Eversource | 17.323¢ | 13.220¢ | City of Somerville Community Choice Electricity | 4.103¢ | 13.300¢ | CleanChoice Energy | 4.023¢ |
-| Arlington | Eversource | 17.323¢ | 13.300¢ | CleanChoice Energy | 4.023¢ | 13.300¢ | CleanChoice Energy | 4.023¢ |
-| Boston | Eversource | 17.323¢ | 13.300¢ | CleanChoice Energy | 4.023¢ | 13.300¢ | CleanChoice Energy | 4.023¢ |
-| Brookline | Eversource | 17.323¢ | 13.300¢ | CleanChoice Energy | 4.023¢ | 13.300¢ | CleanChoice Energy | 4.023¢ |
-| Burlington | Eversource | 17.323¢ | 13.300¢ | CleanChoice Energy | 4.023¢ | 13.300¢ | CleanChoice Energy | 4.023¢ |
-| Cambridge | Eversource | 17.323¢ | 13.300¢ | CleanChoice Energy | 4.023¢ | 13.300¢ | CleanChoice Energy | 4.023¢ |
-| Chelsea | Eversource | 17.323¢ | 13.300¢ | CleanChoice Energy | 4.023¢ | 13.300¢ | CleanChoice Energy | 4.023¢ |
-| Stoneham | Eversource | 17.323¢ | 13.300¢ | CleanChoice Energy | 4.023¢ | 13.300¢ | CleanChoice Energy | 4.023¢ |
-| Woburn | Eversource | 17.323¢ | 13.300¢ | CleanChoice Energy | 4.023¢ | 13.300¢ | CleanChoice Energy | 4.023¢ |
+| Winchester | Eversource | 17.323¢ | 13.120¢ | Town of Winchester: WinPower | 4.203¢ | 13.390¢ | Inspire Clean Energy | 3.933¢ |
+| Waltham | Eversource | 17.323¢ | 13.200¢ | Town of Waltham Community Electricity | 4.123¢ | 13.390¢ | Inspire Clean Energy | 3.933¢ |
+| Somerville | Eversource | 17.323¢ | 13.220¢ | City of Somerville Community Choice Electricity | 4.103¢ | 13.390¢ | Inspire Clean Energy | 3.933¢ |
+| Stoneham | Eversource | 17.323¢ | 13.360¢ | Town of Stoneham Community Electricity Aggregation | 3.963¢ | 13.390¢ | Inspire Clean Energy | 3.933¢ |
+| Arlington | Eversource | 17.323¢ | 13.380¢ | Town of Arlington Community Electricity | 3.943¢ | 13.390¢ | Inspire Clean Energy | 3.933¢ |
+| Boston | Eversource | 17.323¢ | 13.390¢ | Inspire Clean Energy | 3.933¢ | 13.390¢ | Inspire Clean Energy | 3.933¢ |
+| Brookline | Eversource | 17.323¢ | 13.390¢ | Inspire Clean Energy | 3.933¢ | 13.390¢ | Inspire Clean Energy | 3.933¢ |
+| Burlington | Eversource | 17.323¢ | 13.390¢ | Inspire Clean Energy | 3.933¢ | 13.390¢ | Inspire Clean Energy | 3.933¢ |
+| Cambridge | Eversource | 17.323¢ | 13.390¢ | Inspire Clean Energy | 3.933¢ | 13.390¢ | Inspire Clean Energy | 3.933¢ |
+| Chelsea | Eversource | 17.323¢ | 13.390¢ | Inspire Clean Energy | 3.933¢ | 13.390¢ | Inspire Clean Energy | 3.933¢ |
+| Woburn | Eversource | 17.323¢ | 13.390¢ | Inspire Clean Energy | 3.933¢ | 13.390¢ | Inspire Clean Energy | 3.933¢ |
 | Everett | National Grid | 17.185¢ | 13.290¢ | Inspire Clean Energy | 3.895¢ | 13.290¢ | Inspire Clean Energy | 3.895¢ |
 | Malden | National Grid | 17.185¢ | 13.290¢ | Inspire Clean Energy | 3.895¢ | 13.290¢ | Inspire Clean Energy | 3.895¢ |
 | Medford | National Grid | 17.185¢ | 13.290¢ | Inspire Clean Energy | 3.895¢ | 13.290¢ | Inspire Clean Energy | 3.895¢ |
@@ -42,7 +42,7 @@ Rates are in cents per kWh. Savings is basic service minus the offer; a negative
   <img src="charts/all-cities.svg" alt="Small charts, one per city, of the utility basic service rate and the cheapest supplier rate over time">
 </picture>
 
-Larger chart for one city: [Winthrop](charts/winthrop.svg) · [Winchester](charts/winchester.svg) · [Waltham](charts/waltham.svg) · [Somerville](charts/somerville.svg) · [Arlington](charts/arlington.svg) · [Boston](charts/boston.svg) · [Brookline](charts/brookline.svg) · [Burlington](charts/burlington.svg) · [Cambridge](charts/cambridge.svg) · [Chelsea](charts/chelsea.svg) · [Stoneham](charts/stoneham.svg) · [Woburn](charts/woburn.svg) · [Everett](charts/everett.svg) · [Malden](charts/malden.svg) · [Medford](charts/medford.svg) · [Melrose](charts/melrose.svg) · [Quincy](charts/quincy.svg) · [Revere](charts/revere.svg) · [Saugus](charts/saugus.svg)
+Larger chart for one city: [Winthrop](charts/winthrop.svg) · [Winchester](charts/winchester.svg) · [Waltham](charts/waltham.svg) · [Somerville](charts/somerville.svg) · [Stoneham](charts/stoneham.svg) · [Arlington](charts/arlington.svg) · [Boston](charts/boston.svg) · [Brookline](charts/brookline.svg) · [Burlington](charts/burlington.svg) · [Cambridge](charts/cambridge.svg) · [Chelsea](charts/chelsea.svg) · [Woburn](charts/woburn.svg) · [Everett](charts/everett.svg) · [Malden](charts/malden.svg) · [Medford](charts/medford.svg) · [Melrose](charts/melrose.svg) · [Quincy](charts/quincy.svg) · [Revere](charts/revere.svg) · [Saugus](charts/saugus.svg)
 
 ## How this works
 
