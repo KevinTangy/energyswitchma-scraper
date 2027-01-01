@@ -2,7 +2,7 @@
 
 Daily electricity supply rates from [EnergySwitch MA](https://energyswitchma.gov), comparing each city's utility basic service rate (National Grid or Eversource) with the cheapest supplier offer.
 
-**Last updated:** December 31, 2026
+**Last updated:** January 1, 2027
 
 ## Today's savings
 
